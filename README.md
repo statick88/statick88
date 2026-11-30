@@ -1,115 +1,46 @@
-<h1 align="center">Hi 👋, I'm Diego Saavedra</h1>
-<h3 align="center">
-A passionate Full Stack Developer, Learning Engineer, Artificial Intelligence, and Data Science enthusiast
-</h3>
+<h1 align="center">Hola, soy Diego Medardo Saavedra Garc&#237;a &#128075;</h1>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=statick88&label=Profile%20views&color=0e75b6&style=flat" alt="statick88" />
+<p align="center">
+  <strong>Desarrollador Full Stack &#183; Investigador en Ciberseguridad &#183; Docente universitario</strong>
 </p>
 
-### Hi there 👋
-
-- 🇪🇨 **Teacher** at the [Department of Computer Science at the University of Armed Forces ESPE](https://dcco.espe.edu.ec/). Technologies I teach: 
-  - Quarto, Python, Django, Flask, FastAPI, HTML5, CSS3, JavaScript, Typescript, React, Next, Nest, Angular, Vue, Svelte, C#, .Net, Java, Spring Boot, Ruby, Ruby on Rails, AWS, Azure, Railway, Vercel, GitHub Pages.
-  
-- 🇪🇨 **Facilitator of Technology Courses** at [Abacom](https://abacom.edu.ec/). Technologies I teach:
-  - Python, Django, HTML5, CSS3, JavaScript.
-  
-- 🇪🇨 **Facilitator of Technology Courses** at [Coding Academy](https://codingsacademy.com/). Technologies I teach:
-  - Python, Django, Flask, FastAPI, HTML5, CSS3, JavaScript, React, Railway, Vercel, GitHub Pages.
-
----
-
-## 📚 Courses and eBooks
-
-## Botcamps
-- [Bootcamp de Desarrollo Web FullStack](https://statick88.github.io/bootcamp_fullstack/)
-- [Bootcamp de Desarrollo Movil con Flutter](https://statick88.github.io/bootcamp_desarrollo_movil_flutter/unidades/unidad0/2_github_classroom.html)
-
-### Backend Development
-- [Django and React](https://statick88.github.io/course_of_django_and_react/)
-- [FastAPI](https://statick88.github.io/course_of_FastAPI/)
-- [Ruby on Rails](https://statick88.github.io/course_of_ruby_on_rails/)
-- [Docker](https://statick88.github.io/course_docker/)
-
-### Frontend Development
-- [TypeScript](https://statick88.github.io/course_of_typescript/)
-- [React](https://statick88.github.io/course_of_react/)
-- [Next.js](https://statick88.github.io/course_of_next/)
-
-### Data Science & Data Engineering
-- [Fundamentals of Data Engineering](https://statick88.github.io/book_fundamentos_dataEngineer/)
-
-### Mobile Development
-- [Curso de Android Studio](https://statick88.github.io/Course_of_Android_Studio/)
----
-
-## 🚀 Academic Signatures and Specialized Courses
-
-- [Advanced Web Programming](https://statick88.github.io/programacionWebAvanzada/)
-- [Secure Software Development](https://statick88.github.io/desarrollo-software-seguro/)
-
----
-
-## 🌐 Connect with me
-
-<p align="left">
-  <a href="https://twitter.com/statick_ds" target="blank">
-    <img src="https://img.shields.io/twitter/follow/statick_ds?logo=twitter&style=for-the-badge" alt="statick_ds" />
-  </a>
+<p align="center">
+  <a href="https://statick88.github.io">Portafolio</a> &#183;
+  <a href="https://www.linkedin.com/in/diego-saavedra-developer/">LinkedIn</a> &#183;
+  <a href="https://x.com/statick_ds">X</a>
 </p>
 
-<a href="https://twitter.com/statick_ds" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="statick_ds" height="30" width="40" />
-</a>
-<a href="https://linkedin.com/in/diego-saavedra-developer" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" />
-</a>
+## Sobre m&#237;
 
----
+- Vivo en **Loja, Ecuador**.
+- Cuento con m&#225;s de **10 a&#241;os de experiencia en desarrollo de software** y una amplia trayectoria en docencia de tecnolog&#237;a e ingenier&#237;a de software.
+- Soy M&#225;ster en **Ciencias y Tecnolog&#237;as de la Computaci&#243;n** por la Universidad T&#233;cnica Particular de Loja.
+- Actualmente curso el M&#225;ster en **Ciberseguridad Defensiva y Ofensiva** en la Universidad Complutense de Madrid.
+- Desarrollo proyectos pr&#225;cticos y sustentados en evidencia en ingenier&#237;a de software, Linux, datos, nube y ciberseguridad.
 
-## 🛠️ Languages and Tools
+## &#193;reas t&#233;cnicas
 
-<p align="left">
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40" />
-  </a>
-  <a href="https://angular.io" target="_blank" rel="noreferrer">
-    <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40" />
-  </a>
-  <a href="https://aws.amazon.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40" />
-  </a>
-  <a href="https://babeljs.io/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40" />
-  </a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40" />
-  </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40" />
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40" />
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40" />
-  </a>
-  <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40" />
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40" />
-  </a>
-  <a href="https://gohugo.io/" target="_blank" rel="noreferrer">
-    <img src="https://api.iconify.design/logos-hugo.svg" alt="hugo" width="40" height="40" />
-  </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" />
-  </a>
-  <!-- Add more tools and languages as needed -->
-</p>
+- **Backend:** Python, Django, FastAPI, Node.js, Java, Spring Boot y .NET.
+- **Frontend:** JavaScript, TypeScript, React, Next.js, Angular, Vue y Svelte.
+- **Desarrollo m&#243;vil:** Flutter y React Native.
+- **Datos:** SQL, PostgreSQL, MySQL, MongoDB, DuckDB, SQLite y Parquet.
+- **Nube y DevOps:** Docker, Linux, Git, GitHub Actions, AWS, Azure y Kubernetes.
+- **Ciberseguridad:** hacking &#233;tico, pruebas de penetraci&#243;n, OWASP Top 10, DevSecOps, Burp Suite y Metasploit.
 
+## Proyectos destacados
+
+- [**Lab Linux**](https://github.com/statick88/lab-linux): laboratorio interactivo de administraci&#243;n Linux con 11 unidades, 110 retos pr&#225;cticos y evaluaci&#243;n autom&#225;tica.
+- [**Curso de Python**](https://github.com/statick88/Course_of_python): material p&#250;blico para el aprendizaje pr&#225;ctico del desarrollo con Python.
+- [**Curso de Flutter**](https://github.com/statick88/Course_of_flutter): curr&#237;culo pr&#225;ctico de desarrollo m&#243;vil con Flutter.
+- [**Portafolio profesional**](https://statick88.github.io): proyectos, experiencia, formaci&#243;n y trabajo t&#233;cnico actual.
+
+## Docencia e investigaci&#243;n
+
+Dise&#241;o curr&#237;culos, laboratorios pr&#225;cticos y experiencias de aprendizaje basadas en proyectos sobre programaci&#243;n, ingenier&#237;a de software, Linux, inteligencia artificial y ciberseguridad. Mis intereses actuales de investigaci&#243;n incluyen el desarrollo seguro de software, la anal&#237;tica aplicada, los sistemas ag&#233;nticos y la identidad digital.
+
+## Contacto
+
+- **GitHub:** [github.com/statick88](https://github.com/statick88)
+- **LinkedIn:** [linkedin.com/in/diego-saavedra-developer](https://www.linkedin.com/in/diego-saavedra-developer/)
+- **Portafolio:** [statick88.github.io](https://statick88.github.io)
+- **X:** [@statick_ds](https://x.com/statick_ds)
